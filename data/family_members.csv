@@ -1,0 +1,3 @@
+beneficiary_national_id,family_member_name,national_id,passport_number,relationship,age,is_included
+"12345678901234","Family Member 1","11111111111111","","ابن/ابنة","10","نعم"
+"12345678901234","Family Member 2","22222222222222","","زوج/زوجة","35","نعم"
